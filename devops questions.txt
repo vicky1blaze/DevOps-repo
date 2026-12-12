@@ -1,0 +1,5 @@
+Explain the devops culture and prinicipal in modern software development
+Explain the difference between traditional software development and the devops approach
+Describe the devops lifecycle with a suiteable diagram
+Describe the role of version control system in devops
+Describe git workflow in software development
